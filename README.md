@@ -35,8 +35,6 @@ Users can easily switch between single-column and two-column grid layouts with s
 
 https://github.com/user-attachments/assets/ec0b442d-1ef5-4704-a489-ec666cef1ead
 
-
-
 ## ⚙️ Requirements
 
 - macOS
