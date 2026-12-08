@@ -30,7 +30,7 @@ Users can easily switch between single-column and two-column grid layouts with s
 
 <img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-08 at 16 08 27" src="https://github.com/user-attachments/assets/b5449fe1-4bcb-485d-9f7a-cbf891755b3e" />
 
-<img width="1179" height="2556" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-08 at 16 08 30" src="https://github.com/user-attachments/assets/623e48fc-649e-4df9-bff8-557f2a637e29" />
+<img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-08 at 16 08 30" src="https://github.com/user-attachments/assets/623e48fc-649e-4df9-bff8-557f2a637e29" />
 
 
 https://github.com/user-attachments/assets/ec0b442d-1ef5-4704-a489-ec666cef1ead
